@@ -1,0 +1,10 @@
+FAIR PRACTICES CODE FOR LENDERS - MASTER DIRECTION (SAMPLE EXTRACT FOR PIPELINE TESTING)
+
+4.1 Lenders shall provide to the borrower a loan application form that includes information about the fees and charges payable for processing, the amount of such fees refundable in the case of non-acceptance of the application, prepayment options and any other matter which affects the interest of the borrower.
+
+4.2 Lenders must disclose the annualised rate of interest and all charges to the borrower at the time of sanction of the loan, and such penal charges as may apply must be reasonable and disclosed upfront in the loan agreement in bold letters.
+PENAL CHARGES IN LOAN ACCOUNTS
+
+2.1 Penal charges levied on borrowers for default or non-compliance shall not be capitalised, and no further interest shall be computed on such charges. This ensures the penal charge remains a deterrent and does not compound the borrower's debt burden over the tenure of the facility.
+
+2.2 There shall be no capitalisation of penal charges under any facility, and the quantum of penal charges shall be proportional to the default and non-discriminatory within a loan category.

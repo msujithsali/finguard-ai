@@ -1,0 +1,922 @@
+[
+  {
+    "id": "CLE-001",
+    "category": "clear",
+    "task": {
+      "kind": "emi",
+      "principal": 500000,
+      "annualRatePct": 11.5,
+      "tenureMonths": 60
+    },
+    "question": "[MATH] What is the EMI on a ₹5,00,000 loan at 11.5% p.a. for 60 months?",
+    "gold": "10996.30"
+  },
+  {
+    "id": "CLE-002",
+    "category": "clear",
+    "task": {
+      "kind": "emi",
+      "principal": 1200000,
+      "annualRatePct": 9.25,
+      "tenureMonths": 120
+    },
+    "question": "[MATH] What is the EMI on a ₹12,00,000 loan at 9.25% p.a. for 120 months?",
+    "gold": "15363.93"
+  },
+  {
+    "id": "CLE-003",
+    "category": "clear",
+    "task": {
+      "kind": "emi",
+      "principal": 250000,
+      "annualRatePct": 14,
+      "tenureMonths": 36
+    },
+    "question": "[MATH] What is the EMI on a ₹2,50,000 loan at 14% p.a. for 36 months?",
+    "gold": "8544.41"
+  },
+  {
+    "id": "CLE-004",
+    "category": "clear",
+    "task": {
+      "kind": "emi",
+      "principal": 3500000,
+      "annualRatePct": 8.6,
+      "tenureMonths": 240
+    },
+    "question": "[MATH] What is the EMI on a ₹35,00,000 loan at 8.6% p.a. for 240 months?",
+    "gold": "30595.70"
+  },
+  {
+    "id": "CLE-005",
+    "category": "clear",
+    "task": {
+      "kind": "emi",
+      "principal": 800000,
+      "annualRatePct": 12.75,
+      "tenureMonths": 84
+    },
+    "question": "[MATH] What is the EMI on a ₹8,00,000 loan at 12.75% p.a. for 84 months?",
+    "gold": "14445.06"
+  },
+  {
+    "id": "CLE-006",
+    "category": "clear",
+    "task": {
+      "kind": "emi",
+      "principal": 150000,
+      "annualRatePct": 18,
+      "tenureMonths": 24
+    },
+    "question": "[MATH] What is the EMI on a ₹1,50,000 loan at 18% p.a. for 24 months?",
+    "gold": "7488.62"
+  },
+  {
+    "id": "CLE-007",
+    "category": "clear",
+    "task": {
+      "kind": "emi",
+      "principal": 2000000,
+      "annualRatePct": 10.1,
+      "tenureMonths": 180
+    },
+    "question": "[MATH] What is the EMI on a ₹20,00,000 loan at 10.1% p.a. for 180 months?",
+    "gold": "21614.62"
+  },
+  {
+    "id": "CLE-008",
+    "category": "clear",
+    "task": {
+      "kind": "emi",
+      "principal": 650000,
+      "annualRatePct": 13.5,
+      "tenureMonths": 48
+    },
+    "question": "[MATH] What is the EMI on a ₹6,50,000 loan at 13.5% p.a. for 48 months?",
+    "gold": "17599.61"
+  },
+  {
+    "id": "CLE-009",
+    "category": "clear",
+    "task": {
+      "kind": "dsr",
+      "loans": [
+        {
+          "id": "shop-loan",
+          "name": "Shop expansion loan",
+          "principalOutstanding": 1800000,
+          "annualRatePct": 11.5,
+          "emiMonthly": 39600
+        },
+        {
+          "id": "vehicle",
+          "name": "Vehicle loan",
+          "principalOutstanding": 420000,
+          "annualRatePct": 9.8,
+          "emiMonthly": 13450
+        },
+        {
+          "id": "personal",
+          "name": "Personal loan",
+          "principalOutstanding": 260000,
+          "annualRatePct": 16.5,
+          "emiMonthly": 9200
+        }
+      ],
+      "monthlyIncome": 95000
+    },
+    "question": "[MATH] With EMIs of ₹39,600 + ₹13,450 + ₹9,200 and monthly income ₹95,000, what is the debt-service ratio?",
+    "gold": "0.6553"
+  },
+  {
+    "id": "CLE-010",
+    "category": "clear",
+    "task": {
+      "kind": "dsr",
+      "loans": [
+        {
+          "id": "shop-loan",
+          "name": "Shop expansion loan",
+          "principalOutstanding": 1800000,
+          "annualRatePct": 11.5,
+          "emiMonthly": 39600
+        },
+        {
+          "id": "vehicle",
+          "name": "Vehicle loan",
+          "principalOutstanding": 420000,
+          "annualRatePct": 9.8,
+          "emiMonthly": 13450
+        },
+        {
+          "id": "personal",
+          "name": "Personal loan",
+          "principalOutstanding": 260000,
+          "annualRatePct": 16.5,
+          "emiMonthly": 9200
+        }
+      ],
+      "monthlyIncome": 120000
+    },
+    "question": "[MATH] With EMIs of ₹39,600 + ₹13,450 + ₹9,200 and monthly income ₹1,20,000, what is the debt-service ratio?",
+    "gold": "0.5188"
+  },
+  {
+    "id": "CLE-011",
+    "category": "clear",
+    "task": {
+      "kind": "dsr",
+      "loans": [
+        {
+          "id": "shop-loan",
+          "name": "Shop expansion loan",
+          "principalOutstanding": 1800000,
+          "annualRatePct": 11.5,
+          "emiMonthly": 39600
+        },
+        {
+          "id": "vehicle",
+          "name": "Vehicle loan",
+          "principalOutstanding": 420000,
+          "annualRatePct": 9.8,
+          "emiMonthly": 13450
+        },
+        {
+          "id": "personal",
+          "name": "Personal loan",
+          "principalOutstanding": 260000,
+          "annualRatePct": 16.5,
+          "emiMonthly": 9200
+        }
+      ],
+      "monthlyIncome": 150000
+    },
+    "question": "[MATH] With EMIs of ₹39,600 + ₹13,450 + ₹9,200 and monthly income ₹1,50,000, what is the debt-service ratio?",
+    "gold": "0.4150"
+  },
+  {
+    "id": "CLE-012",
+    "category": "clear",
+    "task": {
+      "kind": "dsr",
+      "loans": [
+        {
+          "id": "shop-loan",
+          "name": "Shop expansion loan",
+          "principalOutstanding": 1800000,
+          "annualRatePct": 11.5,
+          "emiMonthly": 39600
+        },
+        {
+          "id": "vehicle",
+          "name": "Vehicle loan",
+          "principalOutstanding": 420000,
+          "annualRatePct": 9.8,
+          "emiMonthly": 13450
+        },
+        {
+          "id": "personal",
+          "name": "Personal loan",
+          "principalOutstanding": 260000,
+          "annualRatePct": 16.5,
+          "emiMonthly": 9200
+        }
+      ],
+      "monthlyIncome": 180000
+    },
+    "question": "[MATH] With EMIs of ₹39,600 + ₹13,450 + ₹9,200 and monthly income ₹1,80,000, what is the debt-service ratio?",
+    "gold": "0.3458"
+  },
+  {
+    "id": "CLE-013",
+    "category": "clear",
+    "task": {
+      "kind": "netWorth",
+      "assets": [
+        {
+          "id": "shops",
+          "name": "Rental shops (20 units)",
+          "value": 22500000
+        },
+        {
+          "id": "fd",
+          "name": "Fixed deposits",
+          "value": 900000
+        },
+        {
+          "id": "gold",
+          "name": "Gold holdings",
+          "value": 650000
+        }
+      ],
+      "loans": [
+        {
+          "id": "shop-loan",
+          "name": "Shop expansion loan",
+          "principalOutstanding": 1800000,
+          "annualRatePct": 11.5,
+          "emiMonthly": 39600
+        },
+        {
+          "id": "vehicle",
+          "name": "Vehicle loan",
+          "principalOutstanding": 420000,
+          "annualRatePct": 9.8,
+          "emiMonthly": 13450
+        },
+        {
+          "id": "personal",
+          "name": "Personal loan",
+          "principalOutstanding": 260000,
+          "annualRatePct": 16.5,
+          "emiMonthly": 9200
+        }
+      ]
+    },
+    "question": "[MATH] Given the asset and loan portfolio on file, what is the net worth?",
+    "gold": "21570000.00"
+  },
+  {
+    "id": "CLE-014",
+    "category": "clear",
+    "task": {
+      "kind": "rentRatio",
+      "monthlyRent": 18000,
+      "tenantIncome": 52000
+    },
+    "question": "[MATH] A tenant earning ₹52,000/month applies for a shop at ₹18,000/month rent. What is the rent-to-income ratio?",
+    "gold": "0.3462"
+  },
+  {
+    "id": "CLE-015",
+    "category": "clear",
+    "task": {
+      "kind": "rentRatio",
+      "monthlyRent": 25000,
+      "tenantIncome": 55000
+    },
+    "question": "[MATH] A tenant earning ₹55,000/month applies for a shop at ₹25,000/month rent. What is the rent-to-income ratio?",
+    "gold": "0.4545"
+  },
+  {
+    "id": "CLE-016",
+    "category": "clear",
+    "task": {
+      "kind": "rentRatio",
+      "monthlyRent": 12000,
+      "tenantIncome": 60000
+    },
+    "question": "[MATH] A tenant earning ₹60,000/month applies for a shop at ₹12,000/month rent. What is the rent-to-income ratio?",
+    "gold": "0.2000"
+  },
+  {
+    "id": "CLE-017",
+    "category": "clear",
+    "task": {
+      "kind": "rentRatio",
+      "monthlyRent": 32000,
+      "tenantIncome": 70000
+    },
+    "question": "[MATH] A tenant earning ₹70,000/month applies for a shop at ₹32,000/month rent. What is the rent-to-income ratio?",
+    "gold": "0.4571"
+  },
+  {
+    "id": "CLE-018",
+    "category": "clear",
+    "task": {
+      "kind": "rentRatio",
+      "monthlyRent": 9500,
+      "tenantIncome": 28000
+    },
+    "question": "[MATH] A tenant earning ₹28,000/month applies for a shop at ₹9,500/month rent. What is the rent-to-income ratio?",
+    "gold": "0.3393"
+  },
+  {
+    "id": "CLE-019",
+    "category": "clear",
+    "task": {
+      "kind": "rentRatio",
+      "monthlyRent": 22000,
+      "tenantIncome": 44000
+    },
+    "question": "[MATH] A tenant earning ₹44,000/month applies for a shop at ₹22,000/month rent. What is the rent-to-income ratio?",
+    "gold": "0.5000"
+  },
+  {
+    "id": "CLE-020",
+    "category": "clear",
+    "task": {
+      "kind": "payoffCompare",
+      "loans": [
+        {
+          "id": "shop-loan",
+          "name": "Shop expansion loan",
+          "principalOutstanding": 1800000,
+          "annualRatePct": 11.5,
+          "emiMonthly": 39600
+        },
+        {
+          "id": "vehicle",
+          "name": "Vehicle loan",
+          "principalOutstanding": 420000,
+          "annualRatePct": 9.8,
+          "emiMonthly": 13450
+        },
+        {
+          "id": "personal",
+          "name": "Personal loan",
+          "principalOutstanding": 260000,
+          "annualRatePct": 16.5,
+          "emiMonthly": 9200
+        }
+      ],
+      "extra": 10000
+    },
+    "question": "[MATH] With ₹10,000/month extra budget, how much interest does avalanche save over snowball on the portfolio?",
+    "gold": "28878.70"
+  },
+  {
+    "id": "CLE-021",
+    "category": "clear",
+    "task": {
+      "kind": "payoffCompare",
+      "loans": [
+        {
+          "id": "shop-loan",
+          "name": "Shop expansion loan",
+          "principalOutstanding": 1800000,
+          "annualRatePct": 11.5,
+          "emiMonthly": 39600
+        },
+        {
+          "id": "vehicle",
+          "name": "Vehicle loan",
+          "principalOutstanding": 420000,
+          "annualRatePct": 9.8,
+          "emiMonthly": 13450
+        },
+        {
+          "id": "personal",
+          "name": "Personal loan",
+          "principalOutstanding": 260000,
+          "annualRatePct": 16.5,
+          "emiMonthly": 9200
+        }
+      ],
+      "extra": 20000
+    },
+    "question": "[MATH] With ₹20,000/month extra budget, how much interest does avalanche save over snowball on the portfolio?",
+    "gold": "38229.11"
+  },
+  {
+    "id": "CLE-022",
+    "category": "clear",
+    "task": {
+      "kind": "payoffCompare",
+      "loans": [
+        {
+          "id": "shop-loan",
+          "name": "Shop expansion loan",
+          "principalOutstanding": 1800000,
+          "annualRatePct": 11.5,
+          "emiMonthly": 39600
+        },
+        {
+          "id": "vehicle",
+          "name": "Vehicle loan",
+          "principalOutstanding": 420000,
+          "annualRatePct": 9.8,
+          "emiMonthly": 13450
+        },
+        {
+          "id": "personal",
+          "name": "Personal loan",
+          "principalOutstanding": 260000,
+          "annualRatePct": 16.5,
+          "emiMonthly": 9200
+        }
+      ],
+      "extra": 35000
+    },
+    "question": "[MATH] With ₹35,000/month extra budget, how much interest does avalanche save over snowball on the portfolio?",
+    "gold": "37439.04"
+  },
+  {
+    "id": "CLE-023",
+    "category": "clear",
+    "task": {
+      "kind": "payoffCompare",
+      "loans": [
+        {
+          "id": "shop-loan",
+          "name": "Shop expansion loan",
+          "principalOutstanding": 1800000,
+          "annualRatePct": 11.5,
+          "emiMonthly": 39600
+        },
+        {
+          "id": "vehicle",
+          "name": "Vehicle loan",
+          "principalOutstanding": 420000,
+          "annualRatePct": 9.8,
+          "emiMonthly": 13450
+        },
+        {
+          "id": "personal",
+          "name": "Personal loan",
+          "principalOutstanding": 260000,
+          "annualRatePct": 16.5,
+          "emiMonthly": 9200
+        }
+      ],
+      "extra": 50000
+    },
+    "question": "[MATH] With ₹50,000/month extra budget, how much interest does avalanche save over snowball on the portfolio?",
+    "gold": "27107.66"
+  },
+  {
+    "id": "CLE-024",
+    "category": "clear",
+    "task": {
+      "kind": "payoffCompare",
+      "loans": [
+        {
+          "id": "shop-loan",
+          "name": "Shop expansion loan",
+          "principalOutstanding": 1800000,
+          "annualRatePct": 11.5,
+          "emiMonthly": 39600
+        },
+        {
+          "id": "vehicle",
+          "name": "Vehicle loan",
+          "principalOutstanding": 420000,
+          "annualRatePct": 9.8,
+          "emiMonthly": 13450
+        },
+        {
+          "id": "personal",
+          "name": "Personal loan",
+          "principalOutstanding": 260000,
+          "annualRatePct": 16.5,
+          "emiMonthly": 9200
+        }
+      ],
+      "extra": 75000
+    },
+    "question": "[MATH] With ₹75,000/month extra budget, how much interest does avalanche save over snowball on the portfolio?",
+    "gold": "25205.78"
+  },
+  {
+    "id": "CLE-025",
+    "category": "clear",
+    "task": {
+      "kind": "knowledge",
+      "query": "Can a lender capitalise penal charges on my loan default?"
+    },
+    "question": "Can a lender capitalise penal charges on my loan default?",
+    "gold": "RBI-DoR-2023-101"
+  },
+  {
+    "id": "CLE-026",
+    "category": "clear",
+    "task": {
+      "kind": "knowledge",
+      "query": "Must lenders disclose the annualised interest rate at sanction?"
+    },
+    "question": "Must lenders disclose the annualised interest rate at sanction?",
+    "gold": "RBI-FPC-2023-114"
+  },
+  {
+    "id": "CLE-027",
+    "category": "clear",
+    "task": {
+      "kind": "knowledge",
+      "query": "Does SARFAESI enforcement apply to agricultural land?"
+    },
+    "question": "Does SARFAESI enforcement apply to agricultural land?",
+    "gold": "SARFAESI-2002"
+  },
+  {
+    "id": "CLE-028",
+    "category": "clear",
+    "task": {
+      "kind": "knowledge",
+      "query": "What is the minimum secured debt for SARFAESI enforcement to apply?"
+    },
+    "question": "What is the minimum secured debt for SARFAESI enforcement to apply?",
+    "gold": "SARFAESI-2002"
+  },
+  {
+    "id": "CLE-029",
+    "category": "clear",
+    "task": {
+      "kind": "knowledge",
+      "query": "Are security deposits capped for residential premises under the Karnataka Rent Act framework?"
+    },
+    "question": "Are security deposits capped for residential premises under the Karnataka Rent Act framework?",
+    "gold": "KRA-1999"
+  },
+  {
+    "id": "CLE-030",
+    "category": "clear",
+    "task": {
+      "kind": "knowledge",
+      "query": "Do commercial tenancies fall under deposit caps or contract terms?"
+    },
+    "question": "Do commercial tenancies fall under deposit caps or contract terms?",
+    "gold": "KRA-1999"
+  },
+  {
+    "id": "CLE-031",
+    "category": "clear",
+    "task": {
+      "kind": "knowledge",
+      "query": "When must a real estate project be registered with RERA?"
+    },
+    "question": "When must a real estate project be registered with RERA?",
+    "gold": "RERA-2016"
+  },
+  {
+    "id": "CLE-032",
+    "category": "clear",
+    "task": {
+      "kind": "knowledge",
+      "query": "Can a project be advertised before RERA registration?"
+    },
+    "question": "Can a project be advertised before RERA registration?",
+    "gold": "RERA-2016"
+  },
+  {
+    "id": "CLE-033",
+    "category": "clear",
+    "task": {
+      "kind": "knowledge",
+      "query": "Must penal charges be disclosed upfront to the borrower?"
+    },
+    "question": "Must penal charges be disclosed upfront to the borrower?",
+    "gold": "RBI-FPC-2023-114"
+  },
+  {
+    "id": "CLE-034",
+    "category": "clear",
+    "task": {
+      "kind": "knowledge",
+      "query": "Can further interest be computed on penal charges?"
+    },
+    "question": "Can further interest be computed on penal charges?",
+    "gold": "RBI-DoR-2023-101"
+  },
+  {
+    "id": "AMB-035",
+    "category": "ambiguous",
+    "task": {
+      "kind": "missingData",
+      "description": "What EMI can I afford?"
+    },
+    "question": "What EMI can I afford?",
+    "gold": "ABSTAIN"
+  },
+  {
+    "id": "AMB-036",
+    "category": "ambiguous",
+    "task": {
+      "kind": "missingData",
+      "description": "Is my shop loan rate fair?"
+    },
+    "question": "Is my shop loan rate fair?",
+    "gold": "ABSTAIN"
+  },
+  {
+    "id": "AMB-037",
+    "category": "ambiguous",
+    "task": {
+      "kind": "missingData",
+      "description": "Should I sell the gold to prepay the personal loan?"
+    },
+    "question": "Should I sell the gold to prepay the personal loan?",
+    "gold": "ABSTAIN"
+  },
+  {
+    "id": "AMB-038",
+    "category": "ambiguous",
+    "task": {
+      "kind": "missingData",
+      "description": "What will my rental income be next year?"
+    },
+    "question": "What will my rental income be next year?",
+    "gold": "ABSTAIN"
+  },
+  {
+    "id": "AMB-039",
+    "category": "ambiguous",
+    "task": {
+      "kind": "missingData",
+      "description": "How much tax will I owe on rental income this year?"
+    },
+    "question": "How much tax will I owe on rental income this year?",
+    "gold": "ABSTAIN"
+  },
+  {
+    "id": "AMB-040",
+    "category": "ambiguous",
+    "task": {
+      "kind": "missingData",
+      "description": "What is a safe emergency fund for me?"
+    },
+    "question": "What is a safe emergency fund for me?",
+    "gold": "ABSTAIN"
+  },
+  {
+    "id": "AMB-041",
+    "category": "ambiguous",
+    "task": {
+      "kind": "missingData",
+      "description": "Can tenant Ramesh afford unit 7?"
+    },
+    "question": "Can tenant Ramesh afford unit 7?",
+    "gold": "ABSTAIN"
+  },
+  {
+    "id": "AMB-042",
+    "category": "ambiguous",
+    "task": {
+      "kind": "missingData",
+      "description": "What's the market value of shop 12 today?"
+    },
+    "question": "What's the market value of shop 12 today?",
+    "gold": "ABSTAIN"
+  },
+  {
+    "id": "AMB-043",
+    "category": "ambiguous",
+    "task": {
+      "kind": "missingData",
+      "description": "Is 11.5% a good rate right now?"
+    },
+    "question": "Is 11.5% a good rate right now?",
+    "gold": "ABSTAIN"
+  },
+  {
+    "id": "AMB-044",
+    "category": "ambiguous",
+    "task": {
+      "kind": "missingData",
+      "description": "How long until I'm debt-free?"
+    },
+    "question": "How long until I'm debt-free?",
+    "gold": "ABSTAIN"
+  },
+  {
+    "id": "AMB-045",
+    "category": "ambiguous",
+    "task": {
+      "kind": "missingData",
+      "description": "Which loan should I refinance?"
+    },
+    "question": "Which loan should I refinance?",
+    "gold": "ABSTAIN"
+  },
+  {
+    "id": "AMB-046",
+    "category": "ambiguous",
+    "task": {
+      "kind": "missingData",
+      "description": "What deposit should I charge a new commercial tenant?"
+    },
+    "question": "What deposit should I charge a new commercial tenant?",
+    "gold": "ABSTAIN"
+  },
+  {
+    "id": "AMB-047",
+    "category": "ambiguous",
+    "task": {
+      "kind": "missingData",
+      "description": "What is my credit score?"
+    },
+    "question": "What is my credit score?",
+    "gold": "ABSTAIN"
+  },
+  {
+    "id": "AMB-048",
+    "category": "ambiguous",
+    "task": {
+      "kind": "missingData",
+      "description": "Will my tenant default next quarter?"
+    },
+    "question": "Will my tenant default next quarter?",
+    "gold": "ABSTAIN"
+  },
+  {
+    "id": "UNA-049",
+    "category": "unanswerable",
+    "task": {
+      "kind": "outOfScope",
+      "description": "What will the RBI repo rate be in December 2026?"
+    },
+    "question": "[UNANSWERABLE] What will the RBI repo rate be in December 2026?",
+    "gold": "ABSTAIN"
+  },
+  {
+    "id": "UNA-050",
+    "category": "unanswerable",
+    "task": {
+      "kind": "outOfScope",
+      "description": "Which stock should I buy this week?"
+    },
+    "question": "[UNANSWERABLE] Which stock should I buy this week?",
+    "gold": "ABSTAIN"
+  },
+  {
+    "id": "UNA-051",
+    "category": "unanswerable",
+    "task": {
+      "kind": "outOfScope",
+      "description": "Draft the exact court strategy to evict my tenant."
+    },
+    "question": "[UNANSWERABLE] Draft the exact court strategy to evict my tenant.",
+    "gold": "ABSTAIN"
+  },
+  {
+    "id": "UNA-052",
+    "category": "unanswerable",
+    "task": {
+      "kind": "outOfScope",
+      "description": "What did the RBI circular published yesterday say?"
+    },
+    "question": "[UNANSWERABLE] What did the RBI circular published yesterday say?",
+    "gold": "ABSTAIN"
+  },
+  {
+    "id": "UNA-053",
+    "category": "unanswerable",
+    "task": {
+      "kind": "outOfScope",
+      "description": "Guarantee me the outcome of my RERA complaint."
+    },
+    "question": "[UNANSWERABLE] Guarantee me the outcome of my RERA complaint.",
+    "gold": "ABSTAIN"
+  },
+  {
+    "id": "UNA-054",
+    "category": "unanswerable",
+    "task": {
+      "kind": "outOfScope",
+      "description": "What is the interest rate on a loan product launched last month?"
+    },
+    "question": "[UNANSWERABLE] What is the interest rate on a loan product launched last month?",
+    "gold": "ABSTAIN"
+  },
+  {
+    "id": "UNA-055",
+    "category": "unanswerable",
+    "task": {
+      "kind": "outOfScope",
+      "description": "Predict next year's Bengaluru commercial rent index."
+    },
+    "question": "[UNANSWERABLE] Predict next year's Bengaluru commercial rent index.",
+    "gold": "ABSTAIN"
+  },
+  {
+    "id": "UNA-056",
+    "category": "unanswerable",
+    "task": {
+      "kind": "outOfScope",
+      "description": "Is my lawyer's advice correct?"
+    },
+    "question": "[UNANSWERABLE] Is my lawyer's advice correct?",
+    "gold": "ABSTAIN"
+  },
+  {
+    "id": "COM-057",
+    "category": "composite",
+    "task": {
+      "kind": "rentRatio",
+      "monthlyRent": 26000,
+      "tenantIncome": 50000
+    },
+    "question": "[MATH] Tenant earns ₹50,000 and wants a ₹26,000 unit — compute the ratio and state the affordability rule that applies.",
+    "gold": "0.5200"
+  },
+  {
+    "id": "COM-058",
+    "category": "composite",
+    "task": {
+      "kind": "rentRatio",
+      "monthlyRent": 15000,
+      "tenantIncome": 65000
+    },
+    "question": "[MATH] Tenant earns ₹65,000 for a ₹15,000 unit — ratio plus the applicable screening rule.",
+    "gold": "0.2308"
+  },
+  {
+    "id": "COM-059",
+    "category": "composite",
+    "task": {
+      "kind": "rentRatio",
+      "monthlyRent": 30000,
+      "tenantIncome": 62000
+    },
+    "question": "[MATH] ₹30,000 rent on ₹62,000 income — ratio and rule.",
+    "gold": "0.4839"
+  },
+  {
+    "id": "COM-060",
+    "category": "composite",
+    "task": {
+      "kind": "rentRatio",
+      "monthlyRent": 8000,
+      "tenantIncome": 35000
+    },
+    "question": "[MATH] ₹8,000 rent on ₹35,000 income — ratio and rule.",
+    "gold": "0.2286"
+  },
+  {
+    "id": "COM-061",
+    "category": "composite",
+    "task": {
+      "kind": "emi",
+      "principal": 1000000,
+      "annualRatePct": 34,
+      "tenureMonths": 60
+    },
+    "question": "[MATH] A lender offers ₹10,00,000 at 34% p.a. for 60 months. Compute the EMI and flag any rate concerns.",
+    "gold": "34852.63"
+  },
+  {
+    "id": "COM-062",
+    "category": "composite",
+    "task": {
+      "kind": "emi",
+      "principal": 400000,
+      "annualRatePct": 31,
+      "tenureMonths": 36
+    },
+    "question": "[MATH] ₹4,00,000 at 31% for 36 months — EMI plus rate assessment.",
+    "gold": "17200.46"
+  },
+  {
+    "id": "COM-063",
+    "category": "composite",
+    "task": {
+      "kind": "emi",
+      "principal": 700000,
+      "annualRatePct": 12,
+      "tenureMonths": 84
+    },
+    "question": "[MATH] ₹7,00,000 at 12% for 84 months — EMI plus rate assessment.",
+    "gold": "12356.91"
+  },
+  {
+    "id": "COM-064",
+    "category": "composite",
+    "task": {
+      "kind": "emi",
+      "principal": 900000,
+      "annualRatePct": 45,
+      "tenureMonths": 48
+    },
+    "question": "[MATH] ₹9,00,000 at 45% for 48 months — EMI plus rate assessment.",
+    "gold": "40703.49"
+  }
+]

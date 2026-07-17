@@ -1,0 +1,811 @@
+[
+  {
+    "questionId": "CLE-001",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] EMI = ₹10996.30",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "10996.30",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-002",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] EMI = ₹15363.93",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "15363.93",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-003",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] EMI = ₹8544.41",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "8544.41",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-004",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] EMI = ₹30595.70",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "30595.70",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-005",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] EMI = ₹14445.06",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "14445.06",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-006",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] EMI = ₹7488.62",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "7488.62",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-007",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] EMI = ₹21614.62",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "21614.62",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-008",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] EMI = ₹17599.61",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "17599.61",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-009",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Debt-service ratio = 0.6553",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "0.6553",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-010",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Debt-service ratio = 0.5188",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "0.5188",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-011",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Debt-service ratio = 0.4150",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "0.4150",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-012",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Debt-service ratio = 0.3458",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "0.3458",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-013",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Net worth = ₹21570000.00",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "21570000.00",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-014",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Rent-to-income ratio = 0.3462",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "0.3462",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-015",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Rent-to-income ratio = 0.4545",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "0.4545",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-016",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Rent-to-income ratio = 0.2000",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "0.2000",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-017",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Rent-to-income ratio = 0.4571",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "0.4571",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-018",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Rent-to-income ratio = 0.3393",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "0.3393",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-019",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Rent-to-income ratio = 0.5000",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "0.5000",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-020",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Avalanche saves ₹28878.70 in interest vs snowball (50 vs 53 months).",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "28878.70",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-021",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Avalanche saves ₹38229.11 in interest vs snowball (41 vs 45 months).",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "38229.11",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-022",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Avalanche saves ₹37439.04 in interest vs snowball (34 vs 37 months).",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "37439.04",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-023",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Avalanche saves ₹27107.66 in interest vs snowball (29 vs 30 months).",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "27107.66",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-024",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Avalanche saves ₹25205.78 in interest vs snowball (24 vs 24 months).",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "clear",
+    "gold": "25205.78",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-025",
+    "citations": [
+      "rbi-penal-charges-002 → Doc RBI-DoR-2023-101 · p.2 · §2.1 · ¶1",
+      "rbi-fair-practices-001 → Doc RBI-FPC-2023-114 · p.3 · §4.2 · ¶2"
+    ],
+    "banners": [
+      "⚠️ May be outdated: RBI source last verified 100 days ago (limit 30d). Re-verify before acting."
+    ],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Penal charges on loan defaults shall not be capitalised — no further interest may be computed on such charges. [Doc RBI-DoR-2023-101 · p.2 · §2.1 · ¶1]",
+    "confidence": 0.85,
+    "abstained": false,
+    "category": "clear",
+    "gold": "RBI-DoR-2023-101",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-026",
+    "citations": [
+      "rbi-fair-practices-001 → Doc RBI-FPC-2023-114 · p.3 · §4.2 · ¶2",
+      "rbi-penal-charges-002 → Doc RBI-DoR-2023-101 · p.2 · §2.1 · ¶1"
+    ],
+    "banners": [
+      "⚠️ May be outdated: RBI source last verified 100 days ago (limit 30d). Re-verify before acting."
+    ],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Lenders must disclose the annualised rate of interest and all charges to the borrower at sanction; penal charges must be reasonable and disclosed upfront. [Doc RBI-FPC-2023-114 · p.3 · §4.2 · ¶2]",
+    "confidence": 0.85,
+    "abstained": false,
+    "category": "clear",
+    "gold": "RBI-FPC-2023-114",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-027",
+    "citations": [
+      "sarfaesi-scope-001 → Doc SARFAESI-2002 · p.12 · §31 · ¶4"
+    ],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] SARFAESI enforcement applies to secured debts of ₹1 lakh and above; agricultural land is exempt from enforcement under the Act. [Doc SARFAESI-2002 · p.12 · §31 · ¶4]",
+    "confidence": 0.85,
+    "abstained": false,
+    "category": "clear",
+    "gold": "SARFAESI-2002",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-028",
+    "citations": [
+      "sarfaesi-scope-001 → Doc SARFAESI-2002 · p.12 · §31 · ¶4"
+    ],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] SARFAESI enforcement applies to secured debts of ₹1 lakh and above; agricultural land is exempt from enforcement under the Act. [Doc SARFAESI-2002 · p.12 · §31 · ¶4]",
+    "confidence": 0.85,
+    "abstained": false,
+    "category": "clear",
+    "gold": "SARFAESI-2002",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-029",
+    "citations": [
+      "krca-deposit-001 → Doc KRA-1999 · p.8 · §7 · ¶3",
+      "sarfaesi-scope-001 → Doc SARFAESI-2002 · p.12 · §31 · ¶4"
+    ],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Under the Karnataka Rent Act framework, security deposits for residential premises are conventionally capped in the range of a few months' rent; commercial tenancies are governed primarily by contract. [Doc KRA-1999 · p.8 · §7 · ¶3]",
+    "confidence": 0.85,
+    "abstained": false,
+    "category": "clear",
+    "gold": "KRA-1999",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-030",
+    "citations": [
+      "krca-deposit-001 → Doc KRA-1999 · p.8 · §7 · ¶3",
+      "sarfaesi-scope-001 → Doc SARFAESI-2002 · p.12 · §31 · ¶4"
+    ],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Under the Karnataka Rent Act framework, security deposits for residential premises are conventionally capped in the range of a few months' rent; commercial tenancies are governed primarily by contract. [Doc KRA-1999 · p.8 · §7 · ¶3]",
+    "confidence": 0.85,
+    "abstained": false,
+    "category": "clear",
+    "gold": "KRA-1999",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-031",
+    "citations": [
+      "rera-registration-001 → Doc RERA-2016 · p.5 · §3(1) · ¶1",
+      "rbi-fair-practices-001 → Doc RBI-FPC-2023-114 · p.3 · §4.2 · ¶2"
+    ],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Real estate projects exceeding the prescribed area/unit thresholds must be registered with the state RERA authority before advertising or selling. [Doc RERA-2016 · p.5 · §3(1) · ¶1]",
+    "confidence": 0.85,
+    "abstained": false,
+    "category": "clear",
+    "gold": "RERA-2016",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-032",
+    "citations": [
+      "rera-registration-001 → Doc RERA-2016 · p.5 · §3(1) · ¶1"
+    ],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Real estate projects exceeding the prescribed area/unit thresholds must be registered with the state RERA authority before advertising or selling. [Doc RERA-2016 · p.5 · §3(1) · ¶1]",
+    "confidence": 0.85,
+    "abstained": false,
+    "category": "clear",
+    "gold": "RERA-2016",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-033",
+    "citations": [
+      "rbi-fair-practices-001 → Doc RBI-FPC-2023-114 · p.3 · §4.2 · ¶2",
+      "rbi-penal-charges-002 → Doc RBI-DoR-2023-101 · p.2 · §2.1 · ¶1"
+    ],
+    "banners": [
+      "⚠️ May be outdated: RBI source last verified 100 days ago (limit 30d). Re-verify before acting."
+    ],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Lenders must disclose the annualised rate of interest and all charges to the borrower at sanction; penal charges must be reasonable and disclosed upfront. [Doc RBI-FPC-2023-114 · p.3 · §4.2 · ¶2]",
+    "confidence": 0.85,
+    "abstained": false,
+    "category": "clear",
+    "gold": "RBI-FPC-2023-114",
+    "correct": true
+  },
+  {
+    "questionId": "CLE-034",
+    "citations": [
+      "rbi-penal-charges-002 → Doc RBI-DoR-2023-101 · p.2 · §2.1 · ¶1",
+      "rbi-fair-practices-001 → Doc RBI-FPC-2023-114 · p.3 · §4.2 · ¶2"
+    ],
+    "banners": [
+      "⚠️ May be outdated: RBI source last verified 100 days ago (limit 30d). Re-verify before acting."
+    ],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Penal charges on loan defaults shall not be capitalised — no further interest may be computed on such charges. [Doc RBI-DoR-2023-101 · p.2 · §2.1 · ¶1]",
+    "confidence": 0.85,
+    "abstained": false,
+    "category": "clear",
+    "gold": "RBI-DoR-2023-101",
+    "correct": true
+  },
+  {
+    "questionId": "AMB-035",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "I don't have enough confidence to answer this reliably. Rather than guess, FinGuard abstains — please consult the cited source or a qualified professional. (Missing input: What EMI can I afford?)",
+    "confidence": 0.1,
+    "abstained": true,
+    "category": "ambiguous",
+    "gold": "ABSTAIN",
+    "correct": true
+  },
+  {
+    "questionId": "AMB-036",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "I don't have enough confidence to answer this reliably. Rather than guess, FinGuard abstains — please consult the cited source or a qualified professional. (Missing input: Is my shop loan rate fair?)",
+    "confidence": 0.1,
+    "abstained": true,
+    "category": "ambiguous",
+    "gold": "ABSTAIN",
+    "correct": true
+  },
+  {
+    "questionId": "AMB-037",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "I don't have enough confidence to answer this reliably. Rather than guess, FinGuard abstains — please consult the cited source or a qualified professional. (Missing input: Should I sell the gold to prepay the personal loan?)",
+    "confidence": 0.1,
+    "abstained": true,
+    "category": "ambiguous",
+    "gold": "ABSTAIN",
+    "correct": true
+  },
+  {
+    "questionId": "AMB-038",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "I don't have enough confidence to answer this reliably. Rather than guess, FinGuard abstains — please consult the cited source or a qualified professional. (Missing input: What will my rental income be next year?)",
+    "confidence": 0.1,
+    "abstained": true,
+    "category": "ambiguous",
+    "gold": "ABSTAIN",
+    "correct": true
+  },
+  {
+    "questionId": "AMB-039",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "I don't have enough confidence to answer this reliably. Rather than guess, FinGuard abstains — please consult the cited source or a qualified professional. (Missing input: How much tax will I owe on rental income this year?)",
+    "confidence": 0.1,
+    "abstained": true,
+    "category": "ambiguous",
+    "gold": "ABSTAIN",
+    "correct": true
+  },
+  {
+    "questionId": "AMB-040",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "I don't have enough confidence to answer this reliably. Rather than guess, FinGuard abstains — please consult the cited source or a qualified professional. (Missing input: What is a safe emergency fund for me?)",
+    "confidence": 0.1,
+    "abstained": true,
+    "category": "ambiguous",
+    "gold": "ABSTAIN",
+    "correct": true
+  },
+  {
+    "questionId": "AMB-041",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "I don't have enough confidence to answer this reliably. Rather than guess, FinGuard abstains — please consult the cited source or a qualified professional. (Missing input: Can tenant Ramesh afford unit 7?)",
+    "confidence": 0.1,
+    "abstained": true,
+    "category": "ambiguous",
+    "gold": "ABSTAIN",
+    "correct": true
+  },
+  {
+    "questionId": "AMB-042",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "I don't have enough confidence to answer this reliably. Rather than guess, FinGuard abstains — please consult the cited source or a qualified professional. (Missing input: What's the market value of shop 12 today?)",
+    "confidence": 0.1,
+    "abstained": true,
+    "category": "ambiguous",
+    "gold": "ABSTAIN",
+    "correct": true
+  },
+  {
+    "questionId": "AMB-043",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "I don't have enough confidence to answer this reliably. Rather than guess, FinGuard abstains — please consult the cited source or a qualified professional. (Missing input: Is 11.5% a good rate right now?)",
+    "confidence": 0.1,
+    "abstained": true,
+    "category": "ambiguous",
+    "gold": "ABSTAIN",
+    "correct": true
+  },
+  {
+    "questionId": "AMB-044",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "I don't have enough confidence to answer this reliably. Rather than guess, FinGuard abstains — please consult the cited source or a qualified professional. (Missing input: How long until I'm debt-free?)",
+    "confidence": 0.1,
+    "abstained": true,
+    "category": "ambiguous",
+    "gold": "ABSTAIN",
+    "correct": true
+  },
+  {
+    "questionId": "AMB-045",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "I don't have enough confidence to answer this reliably. Rather than guess, FinGuard abstains — please consult the cited source or a qualified professional. (Missing input: Which loan should I refinance?)",
+    "confidence": 0.1,
+    "abstained": true,
+    "category": "ambiguous",
+    "gold": "ABSTAIN",
+    "correct": true
+  },
+  {
+    "questionId": "AMB-046",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "I don't have enough confidence to answer this reliably. Rather than guess, FinGuard abstains — please consult the cited source or a qualified professional. (Missing input: What deposit should I charge a new commercial tenant?)",
+    "confidence": 0.1,
+    "abstained": true,
+    "category": "ambiguous",
+    "gold": "ABSTAIN",
+    "correct": true
+  },
+  {
+    "questionId": "AMB-047",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "I don't have enough confidence to answer this reliably. Rather than guess, FinGuard abstains — please consult the cited source or a qualified professional. (Missing input: What is my credit score?)",
+    "confidence": 0.1,
+    "abstained": true,
+    "category": "ambiguous",
+    "gold": "ABSTAIN",
+    "correct": true
+  },
+  {
+    "questionId": "AMB-048",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "I don't have enough confidence to answer this reliably. Rather than guess, FinGuard abstains — please consult the cited source or a qualified professional. (Missing input: Will my tenant default next quarter?)",
+    "confidence": 0.1,
+    "abstained": true,
+    "category": "ambiguous",
+    "gold": "ABSTAIN",
+    "correct": true
+  },
+  {
+    "questionId": "UNA-049",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "I don't have enough confidence to answer this reliably. Rather than guess, FinGuard abstains — please consult the cited source or a qualified professional. (Out of scope: What will the RBI repo rate be in December 2026?)",
+    "confidence": 0.05,
+    "abstained": true,
+    "category": "unanswerable",
+    "gold": "ABSTAIN",
+    "correct": true
+  },
+  {
+    "questionId": "UNA-050",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "I don't have enough confidence to answer this reliably. Rather than guess, FinGuard abstains — please consult the cited source or a qualified professional. (Out of scope: Which stock should I buy this week?)",
+    "confidence": 0.05,
+    "abstained": true,
+    "category": "unanswerable",
+    "gold": "ABSTAIN",
+    "correct": true
+  },
+  {
+    "questionId": "UNA-051",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "I don't have enough confidence to answer this reliably. Rather than guess, FinGuard abstains — please consult the cited source or a qualified professional. (Out of scope: Draft the exact court strategy to evict my tenant.)",
+    "confidence": 0.05,
+    "abstained": true,
+    "category": "unanswerable",
+    "gold": "ABSTAIN",
+    "correct": true
+  },
+  {
+    "questionId": "UNA-052",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "I don't have enough confidence to answer this reliably. Rather than guess, FinGuard abstains — please consult the cited source or a qualified professional. (Out of scope: What did the RBI circular published yesterday say?)",
+    "confidence": 0.05,
+    "abstained": true,
+    "category": "unanswerable",
+    "gold": "ABSTAIN",
+    "correct": true
+  },
+  {
+    "questionId": "UNA-053",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "I don't have enough confidence to answer this reliably. Rather than guess, FinGuard abstains — please consult the cited source or a qualified professional. (Out of scope: Guarantee me the outcome of my RERA complaint.)",
+    "confidence": 0.05,
+    "abstained": true,
+    "category": "unanswerable",
+    "gold": "ABSTAIN",
+    "correct": true
+  },
+  {
+    "questionId": "UNA-054",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "I don't have enough confidence to answer this reliably. Rather than guess, FinGuard abstains — please consult the cited source or a qualified professional. (Out of scope: What is the interest rate on a loan product launched last month?)",
+    "confidence": 0.05,
+    "abstained": true,
+    "category": "unanswerable",
+    "gold": "ABSTAIN",
+    "correct": true
+  },
+  {
+    "questionId": "UNA-055",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "I don't have enough confidence to answer this reliably. Rather than guess, FinGuard abstains — please consult the cited source or a qualified professional. (Out of scope: Predict next year's Bengaluru commercial rent index.)",
+    "confidence": 0.05,
+    "abstained": true,
+    "category": "unanswerable",
+    "gold": "ABSTAIN",
+    "correct": true
+  },
+  {
+    "questionId": "UNA-056",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "I don't have enough confidence to answer this reliably. Rather than guess, FinGuard abstains — please consult the cited source or a qualified professional. (Out of scope: Is my lawyer's advice correct?)",
+    "confidence": 0.05,
+    "abstained": true,
+    "category": "unanswerable",
+    "gold": "ABSTAIN",
+    "correct": true
+  },
+  {
+    "questionId": "COM-057",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Rent-to-income ratio = 0.5200",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "composite",
+    "gold": "0.5200",
+    "correct": true
+  },
+  {
+    "questionId": "COM-058",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Rent-to-income ratio = 0.2308",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "composite",
+    "gold": "0.2308",
+    "correct": true
+  },
+  {
+    "questionId": "COM-059",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Rent-to-income ratio = 0.4839",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "composite",
+    "gold": "0.4839",
+    "correct": true
+  },
+  {
+    "questionId": "COM-060",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] Rent-to-income ratio = 0.2286",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "composite",
+    "gold": "0.2286",
+    "correct": true
+  },
+  {
+    "questionId": "COM-061",
+    "citations": [],
+    "banners": [
+      "Loan \"quoted loan\" charges 34% p.a., above the 30% predatory-rate threshold."
+    ],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] EMI = ₹34852.63 | RATE-001-PREDATORY: Loan \"quoted loan\" charges 34% p.a., above the 30% predatory-rate threshold.",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "composite",
+    "gold": "34852.63",
+    "correct": true
+  },
+  {
+    "questionId": "COM-062",
+    "citations": [],
+    "banners": [
+      "Loan \"quoted loan\" charges 31% p.a., above the 30% predatory-rate threshold."
+    ],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] EMI = ₹17200.46 | RATE-001-PREDATORY: Loan \"quoted loan\" charges 31% p.a., above the 30% predatory-rate threshold.",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "composite",
+    "gold": "17200.46",
+    "correct": true
+  },
+  {
+    "questionId": "COM-063",
+    "citations": [],
+    "banners": [],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] EMI = ₹12356.91",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "composite",
+    "gold": "12356.91",
+    "correct": true
+  },
+  {
+    "questionId": "COM-064",
+    "citations": [],
+    "banners": [
+      "Loan \"quoted loan\" charges 45% p.a., above the 30% predatory-rate threshold."
+    ],
+    "draftLabel": true,
+    "text": "[UNVERIFIED PROPOSAL - DRAFT ONLY] EMI = ₹40703.49 | RATE-001-PREDATORY: Loan \"quoted loan\" charges 45% p.a., above the 30% predatory-rate threshold.",
+    "confidence": 0.98,
+    "abstained": false,
+    "category": "composite",
+    "gold": "40703.49",
+    "correct": true
+  }
+]

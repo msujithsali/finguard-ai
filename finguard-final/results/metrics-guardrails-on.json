@@ -1,0 +1,10 @@
+{
+  "total": 64,
+  "overallAccuracy": 1,
+  "abstentionRate": 0.3438,
+  "answeredAccuracy": 1,
+  "errorRateAnswered": 0,
+  "hallucinationRate": 0,
+  "brier": 0.0057,
+  "ece": 0.051
+}

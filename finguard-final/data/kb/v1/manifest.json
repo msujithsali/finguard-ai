@@ -1,0 +1,21 @@
+{
+  "version": "v1",
+  "sources": [
+    {
+      "docId": "RBI-FPC-2023-114",
+      "file": "rbi-fpc-sample.txt",
+      "sha256": "118cb8437be50efa2bb6807dd2f5aa8a4ea27a5bd3eeb1edafa9844a4132f742",
+      "pages": 2
+    },
+    {
+      "docId": "SARFAESI-2002",
+      "file": "sarfaesi-sample.txt",
+      "sha256": "04ea57dafec02fe0c4e26ca91b6289bfd15734b5de504e859ce1e87ec8c2dd88",
+      "pages": 1
+    }
+  ],
+  "ingestedAt": "2026-07-11T04:55:46.972Z",
+  "embedder": "hash-ngram",
+  "dim": 256,
+  "chunkCount": 7
+}

@@ -1,0 +1,7 @@
+{
+  "kbVersion": "v1",
+  "files": [
+    { "file": "rbi-fpc-sample.txt", "docId": "RBI-FPC-2023-114", "authority": "RBI", "lastVerifiedDate": "2026-07-10" },
+    { "file": "sarfaesi-sample.txt", "docId": "SARFAESI-2002", "authority": "SARFAESI", "lastVerifiedDate": "2026-07-10" }
+  ]
+}

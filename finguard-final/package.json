@@ -1,0 +1,28 @@
+{
+  "name": "finguard",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "vitest run",
+    "eval": "tsx src/eval/runEval.ts",
+    "ablation": "tsx src/eval/runEval.ts --no-guardrails",
+    "serve": "tsx src/server.ts",
+    "ingest": "tsx src/rag/ingest.ts data/sources/manifest.json",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "devDependencies": {
+    "@types/node": "^26.1.1",
+    "@vitest/coverage-v8": "^4.1.10",
+    "tsx": "^4.23.0",
+    "typescript": "^7.0.2",
+    "vitest": "^4.1.10"
+  },
+  "dependencies": {
+    "pdf-parse": "^2.4.5"
+  }
+}
